@@ -11,18 +11,15 @@ Codex と Claude の週次制限を、入力した基準日時から7日間の�
 
 ## GitHub Pages
 
-GitHubのリポジトリ画面から次のように設定します。
-
-1. **Settings** → **Pages**
-2. **Source** を `Deploy from a branch` に設定
-3. Branchを `main`、フォルダーを `/ (root)` に設定
-4. **Save**
+このリポジトリは `.github/workflows/pages.yml` により、`main` ブランチへのpush時にGitHub Actionsから自動公開されます。
 
 公開URL:
 
 ```text
 https://aotofu.github.io/weekly-limit-meter/
 ```
+
+Actions画面で `Deploy to GitHub Pages` が成功すると公開が完了します。
 
 ## 計算方法
 
